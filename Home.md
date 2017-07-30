@@ -8,7 +8,8 @@ Typically this means copy "custom" to "C:\Program Files (x86)\Electronic Arts\Da
 
 ## Choosing Options
 
-Once installed just run the "OptionsChooser.exe" program from the custom UI directory. You run this every time you want to tweak your UI settings
+Once installed just run the "OptionsChooser.exe" program from the custom UI directory. 
+You run this every time you want to tweak your UI settings
 
 
 
