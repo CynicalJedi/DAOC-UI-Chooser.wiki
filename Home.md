@@ -9,7 +9,10 @@ Typically this means copy "custom" to "C:\Program Files (x86)\Electronic Arts\Da
 ## Choosing Options
 
 Once installed just run the "OptionsChooser.exe" program from the custom UI directory. 
-You run this every time you want to tweak your UI settings
+You run this every time you want to tweak your UI settings. Additional help can be found
+within the program itself.
+
+Double click on the folders on the left hand side to expand options. 
 
 
 
