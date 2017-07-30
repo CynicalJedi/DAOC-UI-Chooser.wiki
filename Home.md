@@ -15,5 +15,7 @@ within the program itself.
 Double click on the folders on the left hand side to expand options. 
 
 
+## FAQ
 
+[Click here for the FAQ](https://github.com/CynicalJedi/DAOC-UI-Chooser/wiki/FAQ)
 
