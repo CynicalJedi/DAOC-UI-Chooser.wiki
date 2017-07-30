@@ -12,7 +12,7 @@ Once installed just run the "OptionsChooser.exe" program from the custom UI dire
 You run this every time you want to tweak your UI settings. Additional help can be found
 within the program itself.
 
-Double click on the folders on the left hand side to expand options. 
+Double click on the folders on the left hand side to expand options or click the "+" to expand all. 
 
 
 ## FAQ
