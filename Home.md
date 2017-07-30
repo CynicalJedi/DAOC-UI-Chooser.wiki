@@ -1,5 +1,7 @@
 Welcome to the DAOC-UI-Chooser wiki!
 
+**This is still a work in progress. If you find issues PLEASE report them.**
+
 ## Install
 
 Simply copy the "custom" directory to the games UI directory 
