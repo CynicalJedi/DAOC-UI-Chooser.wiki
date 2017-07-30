@@ -6,5 +6,10 @@ Simply copy the "custom" directory to the games UI directory
 
 Typically this means copy "custom" to "C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui"
 
+## Choosing Options
+
+Once installed just run the "OptionsChooser.exe" program from the custom UI directory. You run this every time you want to tweak your UI settings
+
+
 
 
