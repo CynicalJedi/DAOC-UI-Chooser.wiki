@@ -18,3 +18,6 @@ There are 87 of them! They are all located somewhere under "custom\Options\Dialo
 
 **The Large (512) NF maps look BAD!**  
 Thats not a question, but I know! I don't have good sources for the NF maps. To make the 512x512 maps work I had to resize the 256x256 ones. They are basically just stretched. If someone has better quality NF maps that are actually up to date let me know and I'll include them (looking at you Broadsword) 
+
+**XXX Doesn't Work!**
+I'm unable to test all the possible combinations of options in this UI. If you find something that doesn't work let me know and I'll try to fix it. You can open an issue here on github (preferred) or post on PostCount (@Ewer) or find me in Discord  (@Ewer) in the Ywain discord. 
