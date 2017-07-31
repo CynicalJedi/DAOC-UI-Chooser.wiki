@@ -22,7 +22,7 @@ Thats not a question, but I know! I don't have good sources for the NF maps. To 
 **The OptionsChooser crashes when I select something**  
 Make sure you copy everything to your DAOC UI directory **BEFORE** running the options chooser.
 
-**Where is the UI directory?**
+**Where is the UI directory?**  
 It is a sub-directory of where you installed the game. Typically this means C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui
 
 **XXX Doesn't Work!**  
