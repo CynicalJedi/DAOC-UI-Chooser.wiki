@@ -19,7 +19,7 @@ There are 87 of them! They are all located somewhere under "custom\Options\Dialo
 **The Large (512) NF maps look BAD!**  
 Thats not a question, but I know! I don't have good sources for the NF maps. To make the 512x512 maps work I had to resize the 256x256 ones. They are basically just stretched. If someone has better quality NF maps that are actually up to date let me know and I'll include them (looking at you Broadsword) 
 
-**The OptionsChooser crashes when I select something**  
+**The OptionsChooser crashes when I select something, why?**  
 Make sure you copy the "custom" directory you downloaded to your DAOC UI directory **BEFORE** running the options chooser.
 
 **Where is the UI directory?**  
