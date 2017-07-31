@@ -21,3 +21,6 @@ Thats not a question, but I know! I don't have good sources for the NF maps. To 
 
 **XXX Doesn't Work!**  
 I'm unable to test all the possible combinations of options in this UI. If you find something that doesn't work let me know and I'll try to fix it. You can open an issue here on github (preferred) or post on PostCount (@Ewer) or find me in Discord  (@Ewer) in the Ywain discord. 
+
+**Why did you change the name / rebrand this?**
+I'm not trying to take credit for all of Bobs hard work. I just wanted everything to point back to this (github) as much as  possible to avoid any confusion and to make sure people got the right thing.
