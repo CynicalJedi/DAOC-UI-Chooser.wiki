@@ -2,7 +2,7 @@
 
 **Isn't this just Bobs UI?**  
 
-Well yes, sorta. It's BobsUI + several years? of fixed needed to keep it working. The last official release of BobsUI was for patch version 1.117 (We are now on 1.123). BobsUI hasn't been updated in ages and every time Broadsword makes a change people in the community have been responsible for patching their UIs. This typically means someone fixes it and posts a zip on PostCount or in Discord and everyone just copies those files over. This has been going on for a long time and from a fresh install of DAOC BobsUI was actually kinda a pain to to get setup and working properly. You had to hunt down and install several patches to get it working. My goal here was to just have something that worked in a centralized place that everyone could easily find and access.
+Well yes, sorta. It's BobsUI + several years? of fixes and patches needed to keep it working. The last official release of BobsUI was for patch version 1.117 (We are now on 1.123). BobsUI hasn't been updated in ages and every time Broadsword makes a change people in the community have been responsible for patching their UIs. This typically means someone fixes it and posts a zip on PostCount or in Discord and everyone just copies those files over. This has been going on for a long time and from a fresh install of DAOC BobsUI was actually kinda a pain to to get setup and working properly. You had to hunt down and install several patches to get it working. My goal here was to just have something that worked in a centralized place that everyone could easily find and access.
 
 **Why did you choose to do this now?**  
 
