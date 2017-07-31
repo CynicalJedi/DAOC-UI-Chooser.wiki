@@ -20,7 +20,7 @@ There are 87 of them! They are all located somewhere under "custom\Options\Dialo
 Thats not a question, but I know! I don't have good sources for the NF maps. To make the 512x512 maps work I had to resize the 256x256 ones. They are basically just stretched. If someone has better quality NF maps that are actually up to date let me know and I'll include them (looking at you Broadsword) 
 
 **The OptionsChooser crashes when I select something**  
-Make sure you copy everything to your DAOC UI directory **BEFORE** running the options chooser.
+Make sure you copy the "custom" directory you downloaded to your DAOC UI directory **BEFORE** running the options chooser.
 
 **Where is the UI directory?**  
 It is a sub-directory of where you installed the game. Typically this means C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui
