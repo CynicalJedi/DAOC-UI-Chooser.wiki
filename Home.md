@@ -21,3 +21,8 @@ Double click on the folders on the left hand side to expand options or click the
 
 [Click here for the FAQ](https://github.com/CynicalJedi/DAOC-UI-Chooser/wiki/FAQ)
 
+## Screen Shots
+
+Slightly outdated screenshots of the various skins available can be found [HERE](https://rawgit.com/CynicalJedi/DAOC-UI-Chooser/master/custom/Options/Dialog%20Skin/Style/ReadMe.html)  
+
+Note in these Screenshots the pperdoll and NF maps are not updated (I didn't have time to take new SS's of everything yet) but it gives you a good general idea of the various styles. They ARE updated in the actual download.
